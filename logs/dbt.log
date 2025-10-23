@@ -1,0 +1,644 @@
+[0m23:48:25.695033 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023E55893940>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023E5833D6A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023E55E4BFA0>]}
+
+
+============================== 23:48:25.710658 | 1c93db68-6289-414a-bd4a-c016f2193d24 ==============================
+[0m23:48:25.710658 [info ] [MainThread]: Running with dbt=1.8.7
+[0m23:48:25.710658 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'debug': 'False', 'warn_error': 'None', 'log_path': 'logs', 'version_check': 'True', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'static_parser': 'True', 'introspect': 'True', 'invocation_command': 'dbt init netflix-project', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'send_anonymous_usage_stats': 'True'}
+[0m23:48:45.272080 [debug] [MainThread]: Starter project path: e:\netflix-dbt-project\venv\lib\site-packages\dbt\include\starter_project
+[0m23:48:45.335418 [info ] [MainThread]: 
+Your new dbt project "Netflix_Project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m23:48:45.335418 [info ] [MainThread]: Setting up your profile.
+[0m23:53:19.241859 [info ] [MainThread]: Profile Netflix_Project written to C:\Users\Admin\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m23:53:19.244959 [debug] [MainThread]: Command `dbt init` succeeded at 23:53:19.244959 after 293.56 seconds
+[0m23:53:19.246975 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023E55893940>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023E55E4BFA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023E585971F0>]}
+[0m23:53:19.246975 [debug] [MainThread]: Flushing usage events
+[0m23:54:54.717362 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019065A43940>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000190684EDE80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019065FFAFA0>]}
+
+
+============================== 23:54:54.717362 | 3a8b51bf-2f15-4b2a-8ca9-a8f66a4aa558 ==============================
+[0m23:54:54.717362 [info ] [MainThread]: Running with dbt=1.8.7
+[0m23:54:54.725483 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'log_path': 'logs', 'debug': 'False', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt debug', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m23:54:54.734440 [info ] [MainThread]: dbt version: 1.8.7
+[0m23:54:54.741838 [info ] [MainThread]: python version: 3.8.6
+[0m23:54:54.741838 [info ] [MainThread]: python path: e:\netflix-dbt-project\venv\scripts\python.exe
+[0m23:54:54.744849 [info ] [MainThread]: os info: Windows-10-10.0.22000-SP0
+[0m23:54:55.022514 [info ] [MainThread]: Using profiles dir at C:\Users\Admin\.dbt
+[0m23:54:55.022514 [info ] [MainThread]: Using profiles.yml file at C:\Users\Admin\.dbt\profiles.yml
+[0m23:54:55.022514 [info ] [MainThread]: Using dbt_project.yml file at E:\Netflix-dbt-project\dbt_project.yml
+[0m23:54:55.030567 [info ] [MainThread]: adapter type: snowflake
+[0m23:54:55.030567 [info ] [MainThread]: adapter version: 1.8.4
+[0m23:54:55.030567 [info ] [MainThread]: Configuration:
+[0m23:54:55.030567 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:54:55.030567 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m23:54:55.036673 [info ] [MainThread]: Required dependencies:
+[0m23:54:55.037221 [debug] [MainThread]: Executing "git --help"
+[0m23:54:55.121171 [debug] [MainThread]: STDOUT: "b"usage: git [--version] [--help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m23:54:55.121171 [debug] [MainThread]: STDERR: "b''"
+[0m23:54:55.121171 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m23:54:55.121171 [info ] [MainThread]: Connection:
+[0m23:54:55.121171 [info ] [MainThread]:   account: FWQPLOT-OQ33513
+[0m23:54:55.121171 [info ] [MainThread]:   user: Pramodd67
+[0m23:54:55.121171 [info ] [MainThread]:   database: netflix_db
+[0m23:54:55.121171 [info ] [MainThread]:   warehouse: compute_wh
+[0m23:54:55.121171 [info ] [MainThread]:   role: Accountadmin
+[0m23:54:55.121171 [info ] [MainThread]:   schema: RAW
+[0m23:54:55.129293 [info ] [MainThread]:   authenticator: None
+[0m23:54:55.129293 [info ] [MainThread]:   oauth_client_id: None
+[0m23:54:55.129293 [info ] [MainThread]:   query_tag: None
+[0m23:54:55.129293 [info ] [MainThread]:   client_session_keep_alive: False
+[0m23:54:55.129293 [info ] [MainThread]:   host: None
+[0m23:54:55.129293 [info ] [MainThread]:   port: None
+[0m23:54:55.129293 [info ] [MainThread]:   proxy_host: None
+[0m23:54:55.129293 [info ] [MainThread]:   proxy_port: None
+[0m23:54:55.137294 [info ] [MainThread]:   protocol: None
+[0m23:54:55.137294 [info ] [MainThread]:   connect_retries: 1
+[0m23:54:55.137294 [info ] [MainThread]:   connect_timeout: None
+[0m23:54:55.137294 [info ] [MainThread]:   retry_on_database_errors: False
+[0m23:54:55.137294 [info ] [MainThread]:   retry_all: False
+[0m23:54:55.137294 [info ] [MainThread]:   insecure_mode: False
+[0m23:54:55.137294 [info ] [MainThread]:   reuse_connections: None
+[0m23:54:55.137294 [info ] [MainThread]: Registered adapter: snowflake=1.8.4
+[0m23:54:55.145501 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m23:54:55.145501 [debug] [MainThread]: Using snowflake connection "debug"
+[0m23:54:55.145501 [debug] [MainThread]: On debug: select 1 as id
+[0m23:54:55.145501 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:54:56.741224 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m23:54:56.741224 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m23:54:56.741224 [debug] [MainThread]: On debug: No close available on handle
+[0m23:54:56.741224 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m23:54:56.748586 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m23:54:56.748586 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <E:\Netflix-dbt-project\dbt_project.yml> not found
+
+[0m23:54:56.748586 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  250001 (08001): Failed to connect to DB: FWQPLOT-OQ33513.snowflakecomputing.com:443. Incorrect username or password was specified.
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m23:54:56.756588 [debug] [MainThread]: Command `dbt debug` failed at 23:54:56.756588 after 2.09 seconds
+[0m23:54:56.756588 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m23:54:56.756588 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019065A43940>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019068676A00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019068694700>]}
+[0m23:54:56.756588 [debug] [MainThread]: Flushing usage events
+[0m00:04:50.290260 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E4776143D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E47A11FC10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E47A2341F0>]}
+
+
+============================== 00:04:50.332478 | 226cbaf3-5954-49f7-ab65-7409a168c02b ==============================
+[0m00:04:50.332478 [info ] [MainThread]: Running with dbt=1.8.7
+[0m00:04:50.332478 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'debug': 'False', 'log_path': 'logs', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'invocation_command': 'dbt init netflix_project', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m00:04:50.431316 [info ] [MainThread]: A project called netflix_project already exists here.
+[0m00:04:50.431316 [debug] [MainThread]: Command `dbt init` succeeded at 00:04:50.431316 after 0.20 seconds
+[0m00:04:50.431316 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E4776143D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E47A2DC400>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E47A11F3D0>]}
+[0m00:04:50.431316 [debug] [MainThread]: Flushing usage events
+[0m00:08:08.840595 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002574B7153A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002574BBB2F10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002574E1772E0>]}
+
+
+============================== 00:08:08.840595 | b3ac1e07-04ce-43de-a1f8-198c30ef3a0c ==============================
+[0m00:08:08.840595 [info ] [MainThread]: Running with dbt=1.8.7
+[0m00:08:08.840595 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'version_check': 'True', 'debug': 'False', 'log_path': 'logs', 'fail_fast': 'False', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'static_parser': 'True', 'introspect': 'True', 'invocation_command': 'dbt debug --config-dir', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'send_anonymous_usage_stats': 'True'}
+[0m00:08:08.864226 [info ] [MainThread]: To view your profiles.yml file, run:
+
+start C:\Users\Admin\.dbt
+[0m00:08:08.866542 [debug] [MainThread]: Command `dbt debug` succeeded at 00:08:08.866542 after 0.07 seconds
+[0m00:08:08.866542 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002574B7153A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002574BBB2F10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002574E177400>]}
+[0m00:08:08.866542 [debug] [MainThread]: Flushing usage events
+[0m00:10:19.288189 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025E23772940>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025E263BB7F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025E263BBDF0>]}
+
+
+============================== 00:10:19.291802 | 385457a9-d7f0-4a48-8595-08fccb4af1ec ==============================
+[0m00:10:19.291802 [info ] [MainThread]: Running with dbt=1.8.7
+[0m00:10:19.292968 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:/Users/Admin/.dbt/', 'debug': 'False', 'version_check': 'True', 'log_path': 'logs', 'warn_error': 'None', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'False', 'log_format': 'default', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt run --profiles-dir C:/Users/Admin/.dbt/', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m00:10:19.292968 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path E:\Netflix-dbt-project\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m00:10:19.295156 [debug] [MainThread]: Command `dbt run` failed at 00:10:19.295156 after 0.06 seconds
+[0m00:10:19.295156 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025E23772940>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025E263BDD00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025E263BBD00>]}
+[0m00:10:19.296230 [debug] [MainThread]: Flushing usage events
+[0m00:13:54.083427 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020ED23033D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020ED4E0FC10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020ED4F301F0>]}
+
+
+============================== 00:13:54.083427 | a5809144-4361-4e24-96c3-eb4675f414f6 ==============================
+[0m00:13:54.083427 [info ] [MainThread]: Running with dbt=1.8.7
+[0m00:13:54.083427 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'log_path': 'logs', 'fail_fast': 'False', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'static_parser': 'True', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'target_path': 'None', 'invocation_command': 'dbt deps', 'send_anonymous_usage_stats': 'True'}
+[0m00:13:54.083427 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path E:\Netflix-dbt-project\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m00:13:54.083427 [debug] [MainThread]: Command `dbt deps` failed at 00:13:54.083427 after 0.06 seconds
+[0m00:13:54.083427 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020ED23033D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020ED4385520>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020ED4D7CB20>]}
+[0m00:13:54.083427 [debug] [MainThread]: Flushing usage events
+[0m00:14:33.530123 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000266F6ED63A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000266F7372F10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000266F99352E0>]}
+
+
+============================== 00:14:33.530123 | 4e9de728-9020-488e-99b9-0fb3e3af4998 ==============================
+[0m00:14:33.530123 [info ] [MainThread]: Running with dbt=1.8.7
+[0m00:14:33.530123 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'debug': 'False', 'warn_error': 'None', 'log_path': 'logs', 'fail_fast': 'False', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'static_parser': 'True', 'invocation_command': 'dbt deps --project-dir E:\\Netflix-dbt-project', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m00:14:33.530123 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path E:\Netflix-dbt-project\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m00:14:33.545810 [debug] [MainThread]: Command `dbt deps` failed at 00:14:33.530123 after 0.06 seconds
+[0m00:14:33.545810 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000266F6ED63A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000266F8E111F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000266F977C700>]}
+[0m00:14:33.545810 [debug] [MainThread]: Flushing usage events
+[0m00:15:47.507429 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000264ADC433D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000264AFD561C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000264AE6D60D0>]}
+
+
+============================== 00:15:47.507429 | 569b8fe3-ea2d-4450-a5e3-5e36f13e8e86 ==============================
+[0m00:15:47.507429 [info ] [MainThread]: Running with dbt=1.8.7
+[0m00:15:47.507429 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'debug': 'False', 'warn_error': 'None', 'log_path': 'logs', 'fail_fast': 'False', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'target_path': 'None', 'invocation_command': 'dbt init Netflix-dbt-project', 'send_anonymous_usage_stats': 'True'}
+[0m00:16:17.726830 [info ] [MainThread]: A project called Netflix_Project already exists here.
+[0m00:16:17.730570 [debug] [MainThread]: Command `dbt init` succeeded at 00:16:17.730570 after 30.26 seconds
+[0m00:16:17.730570 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000264ADC433D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000264B06FDD90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000264B0957310>]}
+[0m00:16:17.733104 [debug] [MainThread]: Flushing usage events
+[0m00:16:27.726029 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017FE7FC03A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017FEA04C5B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017FEAA34070>]}
+
+
+============================== 00:16:27.726029 | b8b44319-27c0-47a9-93c0-68b9b624cce4 ==============================
+[0m00:16:27.726029 [info ] [MainThread]: Running with dbt=1.8.7
+[0m00:16:27.726029 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'debug': 'False', 'fail_fast': 'False', 'log_path': 'logs', 'version_check': 'True', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'introspect': 'True', 'static_parser': 'True', 'log_format': 'default', 'target_path': 'None', 'invocation_command': 'dbt clean', 'send_anonymous_usage_stats': 'True'}
+[0m00:16:27.726029 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path E:\Netflix-dbt-project\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m00:16:27.726029 [debug] [MainThread]: Command `dbt clean` failed at 00:16:27.726029 after 0.06 seconds
+[0m00:16:27.726029 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017FE7FC03A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017FEABCB0A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017FEABCB2B0>]}
+[0m00:16:27.726029 [debug] [MainThread]: Flushing usage events
+[0m00:19:00.968290 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E4565F3B20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E4553A24F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E4584F3460>]}
+
+
+============================== 00:19:01.015299 | b5b0eb49-30d2-4761-8ee3-e90e9ef1fc0e ==============================
+[0m00:19:01.015299 [info ] [MainThread]: Running with dbt=1.8.7
+[0m00:19:01.015299 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'debug': 'False', 'version_check': 'True', 'log_path': 'logs', 'warn_error': 'None', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'introspect': 'True', 'invocation_command': 'dbt init Netflix_Project', 'static_parser': 'True', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m00:19:01.069332 [debug] [MainThread]: Starter project path: c:\users\admin\appdata\local\programs\python\python38\lib\site-packages\dbt\include\starter_project
+[0m00:19:02.626815 [info ] [MainThread]: 
+Your new dbt project "Netflix_Project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m00:19:02.630198 [info ] [MainThread]: Setting up your profile.
+[0m00:21:29.898647 [info ] [MainThread]: Profile Netflix_Project written to C:\Users\Admin\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m00:21:29.906892 [debug] [MainThread]: Command `dbt init` succeeded at 00:21:29.906892 after 148.98 seconds
+[0m00:21:29.906892 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E4565F3B20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E45906BB80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E45912A7C0>]}
+[0m00:21:29.909468 [debug] [MainThread]: Flushing usage events
+[0m00:21:46.955866 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023406A83B20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000234058324F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023408982460>]}
+
+
+============================== 00:21:46.955866 | f52b9273-6b55-448f-9162-4e5eae90c2d9 ==============================
+[0m00:21:46.955866 [info ] [MainThread]: Running with dbt=1.8.7
+[0m00:21:46.971027 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'debug': 'False', 'log_path': 'logs', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'invocation_command': 'dbt debug', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m00:21:46.971027 [info ] [MainThread]: dbt version: 1.8.7
+[0m00:21:46.971027 [info ] [MainThread]: python version: 3.8.6
+[0m00:21:46.985999 [info ] [MainThread]: python path: c:\users\admin\appdata\local\programs\python\python38\python.exe
+[0m00:21:46.985999 [info ] [MainThread]: os info: Windows-10-10.0.22000-SP0
+[0m00:21:47.702638 [info ] [MainThread]: Using profiles dir at C:\Users\Admin\.dbt
+[0m00:21:47.702638 [info ] [MainThread]: Using profiles.yml file at C:\Users\Admin\.dbt\profiles.yml
+[0m00:21:47.702638 [info ] [MainThread]: Using dbt_project.yml file at E:\Netflix-dbt-project\dbt_project.yml
+[0m00:21:47.702638 [info ] [MainThread]: adapter type: snowflake
+[0m00:21:47.718251 [info ] [MainThread]: adapter version: 1.8.4
+[0m00:21:47.718251 [info ] [MainThread]: Configuration:
+[0m00:21:47.720463 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m00:21:47.720463 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m00:21:47.722663 [info ] [MainThread]: Required dependencies:
+[0m00:21:47.723669 [debug] [MainThread]: Executing "git --help"
+[0m00:21:47.820359 [debug] [MainThread]: STDOUT: "b"usage: git [--version] [--help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m00:21:47.893094 [debug] [MainThread]: STDERR: "b''"
+[0m00:21:47.909417 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m00:21:47.909417 [info ] [MainThread]: Connection:
+[0m00:21:47.909417 [info ] [MainThread]:   account: FWQPLOT-OQ33513
+[0m00:21:47.909417 [info ] [MainThread]:   user: Pramodd67
+[0m00:21:47.909417 [info ] [MainThread]:   database: netflixdb
+[0m00:21:47.919037 [info ] [MainThread]:   warehouse: compute_eh
+[0m00:21:47.920440 [info ] [MainThread]:   role: Accountadmin
+[0m00:21:47.922959 [info ] [MainThread]:   schema: raw
+[0m00:21:47.924921 [info ] [MainThread]:   authenticator: None
+[0m00:21:47.924921 [info ] [MainThread]:   oauth_client_id: None
+[0m00:21:47.924921 [info ] [MainThread]:   query_tag: None
+[0m00:21:47.930626 [info ] [MainThread]:   client_session_keep_alive: False
+[0m00:21:47.932528 [info ] [MainThread]:   host: None
+[0m00:21:47.932528 [info ] [MainThread]:   port: None
+[0m00:21:47.932528 [info ] [MainThread]:   proxy_host: None
+[0m00:21:47.938635 [info ] [MainThread]:   proxy_port: None
+[0m00:21:47.938635 [info ] [MainThread]:   protocol: None
+[0m00:21:47.938635 [info ] [MainThread]:   connect_retries: 1
+[0m00:21:47.938635 [info ] [MainThread]:   connect_timeout: None
+[0m00:21:47.938635 [info ] [MainThread]:   retry_on_database_errors: False
+[0m00:21:47.938635 [info ] [MainThread]:   retry_all: False
+[0m00:21:47.938635 [info ] [MainThread]:   insecure_mode: False
+[0m00:21:47.953729 [info ] [MainThread]:   reuse_connections: None
+[0m00:21:47.956786 [info ] [MainThread]: Registered adapter: snowflake=1.8.4
+[0m00:21:47.956786 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m00:21:47.997939 [debug] [MainThread]: Using snowflake connection "debug"
+[0m00:21:47.997939 [debug] [MainThread]: On debug: select 1 as id
+[0m00:21:48.002270 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:21:49.236830 [debug] [MainThread]: SQL status: SUCCESS 1 in 1.235 seconds
+[0m00:21:49.238904 [debug] [MainThread]: On debug: Close
+[0m00:21:49.619049 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m00:21:49.619049 [info ] [MainThread]: [31m1 check failed:[0m
+[0m00:21:49.619049 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <E:\Netflix-dbt-project\dbt_project.yml> not found
+
+[0m00:21:49.634551 [debug] [MainThread]: Command `dbt debug` failed at 00:21:49.634551 after 2.72 seconds
+[0m00:21:49.636833 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m00:21:49.636833 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023406A83B20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002341A560F40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002341A560700>]}
+[0m00:21:49.636833 [debug] [MainThread]: Flushing usage events
+[0m00:22:06.698462 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000235A98A5B80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000235A8822520>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000235AC349B50>]}
+
+
+============================== 00:22:06.698462 | 289881c7-4c60-4f74-ad4f-495ef6cf82d3 ==============================
+[0m00:22:06.698462 [info ] [MainThread]: Running with dbt=1.8.7
+[0m00:22:06.698462 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'version_check': 'True', 'warn_error': 'None', 'log_path': 'logs', 'fail_fast': 'False', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt clean', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m00:22:06.698462 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path E:\Netflix-dbt-project\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m00:22:06.698462 [debug] [MainThread]: Command `dbt clean` failed at 00:22:06.698462 after 0.06 seconds
+[0m00:22:06.698462 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000235A98A5B80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000235AA33FAF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000235AC4CE700>]}
+[0m00:22:06.698462 [debug] [MainThread]: Flushing usage events
+[0m00:22:12.888334 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000193FFC94B80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000193FF412520>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019382F59B50>]}
+
+
+============================== 00:22:12.898846 | 6faead74-37c3-4c8a-bd36-748f4d7b1445 ==============================
+[0m00:22:12.898846 [info ] [MainThread]: Running with dbt=1.8.7
+[0m00:22:12.898846 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'debug': 'False', 'warn_error': 'None', 'log_path': 'logs', 'version_check': 'True', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'invocation_command': 'dbt init Netflix_Project', 'introspect': 'True', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'send_anonymous_usage_stats': 'True'}
+[0m00:22:12.917910 [info ] [MainThread]: A project called Netflix_Project already exists here.
+[0m00:22:12.917910 [debug] [MainThread]: Command `dbt init` succeeded at 00:22:12.917910 after 0.07 seconds
+[0m00:22:12.920734 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000193FFC94B80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019383181700>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001938312C9D0>]}
+[0m00:22:12.920734 [debug] [MainThread]: Flushing usage events
+[0m00:22:26.469116 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C927B05B20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C92A578E20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C926A83460>]}
+
+
+============================== 00:22:26.479130 | 77db858b-33e7-4711-8767-81854b5ab599 ==============================
+[0m00:22:26.479130 [info ] [MainThread]: Running with dbt=1.8.7
+[0m00:22:26.479130 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'version_check': 'True', 'debug': 'False', 'log_path': 'logs', 'fail_fast': 'False', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'introspect': 'True', 'invocation_command': 'dbt init Netflix_Project', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'send_anonymous_usage_stats': 'True'}
+[0m00:22:26.500886 [debug] [MainThread]: Starter project path: c:\users\admin\appdata\local\programs\python\python38\lib\site-packages\dbt\include\starter_project
+[0m00:22:26.520041 [info ] [MainThread]: 
+Your new dbt project "Netflix_Project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m00:22:26.520041 [info ] [MainThread]: Setting up your profile.
+[0m00:23:50.718572 [info ] [MainThread]: Profile Netflix_Project written to C:\Users\Admin\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m00:23:50.723894 [debug] [MainThread]: Command `dbt init` succeeded at 00:23:50.720157 after 84.29 seconds
+[0m00:23:50.725232 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C927B05B20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C92A578E20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C92A706310>]}
+[0m00:23:50.725232 [debug] [MainThread]: Flushing usage events
+[0m00:24:09.974018 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002FA7FAD1B20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002FA02578E20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002FA7EA52460>]}
+
+
+============================== 00:24:09.989645 | c06e1e8a-c3c1-49be-81c3-90f1d07c70ff ==============================
+[0m00:24:09.989645 [info ] [MainThread]: Running with dbt=1.8.7
+[0m00:24:09.989645 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'log_path': 'logs', 'debug': 'False', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'static_parser': 'True', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'target_path': 'None', 'invocation_command': 'dbt debug', 'send_anonymous_usage_stats': 'True'}
+[0m00:24:10.008109 [info ] [MainThread]: dbt version: 1.8.7
+[0m00:24:10.009031 [info ] [MainThread]: python version: 3.8.6
+[0m00:24:10.009031 [info ] [MainThread]: python path: c:\users\admin\appdata\local\programs\python\python38\python.exe
+[0m00:24:10.011464 [info ] [MainThread]: os info: Windows-10-10.0.22000-SP0
+[0m00:24:10.618651 [info ] [MainThread]: Using profiles dir at C:\Users\Admin\.dbt
+[0m00:24:10.618651 [info ] [MainThread]: Using profiles.yml file at C:\Users\Admin\.dbt\profiles.yml
+[0m00:24:10.618651 [info ] [MainThread]: Using dbt_project.yml file at E:\Netflix-dbt-project\dbt_project.yml
+[0m00:24:10.628662 [info ] [MainThread]: adapter type: snowflake
+[0m00:24:10.628662 [info ] [MainThread]: adapter version: 1.8.4
+[0m00:24:10.628662 [info ] [MainThread]: Configuration:
+[0m00:24:10.628662 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m00:24:10.632583 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m00:24:10.632583 [info ] [MainThread]: Required dependencies:
+[0m00:24:10.632583 [debug] [MainThread]: Executing "git --help"
+[0m00:24:10.733437 [debug] [MainThread]: STDOUT: "b"usage: git [--version] [--help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m00:24:10.733437 [debug] [MainThread]: STDERR: "b''"
+[0m00:24:10.733437 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m00:24:10.733437 [info ] [MainThread]: Connection:
+[0m00:24:10.733437 [info ] [MainThread]:   account: FWQPLOT.OQ33513
+[0m00:24:10.733437 [info ] [MainThread]:   user: Pramodd67
+[0m00:24:10.733437 [info ] [MainThread]:   database: netflix_db
+[0m00:24:10.733437 [info ] [MainThread]:   warehouse: compute_wh
+[0m00:24:10.733437 [info ] [MainThread]:   role: Accountadmin
+[0m00:24:10.733437 [info ] [MainThread]:   schema: raw
+[0m00:24:10.741582 [info ] [MainThread]:   authenticator: None
+[0m00:24:10.741582 [info ] [MainThread]:   oauth_client_id: None
+[0m00:24:10.743635 [info ] [MainThread]:   query_tag: None
+[0m00:24:10.744898 [info ] [MainThread]:   client_session_keep_alive: False
+[0m00:24:10.744898 [info ] [MainThread]:   host: None
+[0m00:24:10.747747 [info ] [MainThread]:   port: None
+[0m00:24:10.749182 [info ] [MainThread]:   proxy_host: None
+[0m00:24:10.749182 [info ] [MainThread]:   proxy_port: None
+[0m00:24:10.749182 [info ] [MainThread]:   protocol: None
+[0m00:24:10.749182 [info ] [MainThread]:   connect_retries: 1
+[0m00:24:10.749182 [info ] [MainThread]:   connect_timeout: None
+[0m00:24:10.749182 [info ] [MainThread]:   retry_on_database_errors: False
+[0m00:24:10.757184 [info ] [MainThread]:   retry_all: False
+[0m00:24:10.757333 [info ] [MainThread]:   insecure_mode: False
+[0m00:24:10.757333 [info ] [MainThread]:   reuse_connections: None
+[0m00:24:10.757333 [info ] [MainThread]: Registered adapter: snowflake=1.8.4
+[0m00:24:10.757333 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m00:24:10.757333 [debug] [MainThread]: Using snowflake connection "debug"
+[0m00:24:10.757333 [debug] [MainThread]: On debug: select 1 as id
+[0m00:24:10.757333 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:24:18.396528 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m00:24:18.398339 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m00:24:18.398339 [debug] [MainThread]: On debug: No close available on handle
+[0m00:24:18.398339 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m00:24:18.398339 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m00:24:18.398339 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <E:\Netflix-dbt-project\dbt_project.yml> not found
+
+[0m00:24:18.398339 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  250001: Could not connect to Snowflake backend after 2 attempt(s).Aborting
+  Verify that the hostnames and port numbers in SYSTEM$ALLOWLIST are added to your firewall's allowed list.
+  To further troubleshoot your connection you may reference the following article: https://docs.snowflake.com/en/user-guide/client-connectivity-troubleshooting/overview.
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m00:24:18.409953 [debug] [MainThread]: Command `dbt debug` failed at 00:24:18.409953 after 8.47 seconds
+[0m00:24:18.409953 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m00:24:18.413980 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002FA7FAD1B20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002FA13B38BE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002FA13A89DF0>]}
+[0m00:24:18.413980 [debug] [MainThread]: Flushing usage events
+[0m00:28:56.441991 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020319F69BB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020318EF4490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002031C9E59A0>]}
+
+
+============================== 00:28:58.043879 | 3adef680-f947-4765-9689-278a6b2c8a8c ==============================
+[0m00:28:58.043879 [info ] [MainThread]: Running with dbt=1.8.7
+[0m00:28:58.043879 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'fail_fast': 'False', 'version_check': 'True', 'log_path': 'logs', 'debug': 'False', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'invocation_command': 'dbt debug', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m00:28:58.090634 [info ] [MainThread]: dbt version: 1.8.7
+[0m00:28:58.090634 [info ] [MainThread]: python version: 3.8.6
+[0m00:28:58.090634 [info ] [MainThread]: python path: c:\users\admin\appdata\local\programs\python\python38\python.exe
+[0m00:28:58.090634 [info ] [MainThread]: os info: Windows-10-10.0.22000-SP0
+[0m00:28:59.055407 [info ] [MainThread]: Using profiles dir at C:\Users\Admin\.dbt
+[0m00:28:59.055407 [info ] [MainThread]: Using profiles.yml file at C:\Users\Admin\.dbt\profiles.yml
+[0m00:28:59.055407 [info ] [MainThread]: Using dbt_project.yml file at E:\Netflix-dbt-project\dbt_project.yml
+[0m00:28:59.055407 [info ] [MainThread]: adapter type: snowflake
+[0m00:28:59.055407 [info ] [MainThread]: adapter version: 1.8.4
+[0m00:28:59.067963 [info ] [MainThread]: Configuration:
+[0m00:28:59.069410 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m00:28:59.069934 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m00:28:59.071693 [info ] [MainThread]: Required dependencies:
+[0m00:28:59.072692 [debug] [MainThread]: Executing "git --help"
+[0m00:28:59.124220 [debug] [MainThread]: STDOUT: "b"usage: git [--version] [--help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m00:28:59.124220 [debug] [MainThread]: STDERR: "b''"
+[0m00:28:59.124220 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m00:28:59.124220 [info ] [MainThread]: Connection:
+[0m00:28:59.124220 [info ] [MainThread]:   account: FWQPLOT.OQ33513
+[0m00:28:59.124220 [info ] [MainThread]:   user: Pramodd67
+[0m00:28:59.124220 [info ] [MainThread]:   database: netflix_db
+[0m00:28:59.124220 [info ] [MainThread]:   warehouse: compute_wh
+[0m00:28:59.124220 [info ] [MainThread]:   role: Accountadmin
+[0m00:28:59.124220 [info ] [MainThread]:   schema: raw
+[0m00:28:59.124220 [info ] [MainThread]:   authenticator: None
+[0m00:28:59.124220 [info ] [MainThread]:   oauth_client_id: None
+[0m00:28:59.124220 [info ] [MainThread]:   query_tag: None
+[0m00:28:59.124220 [info ] [MainThread]:   client_session_keep_alive: False
+[0m00:28:59.124220 [info ] [MainThread]:   host: None
+[0m00:28:59.124220 [info ] [MainThread]:   port: None
+[0m00:28:59.124220 [info ] [MainThread]:   proxy_host: None
+[0m00:28:59.124220 [info ] [MainThread]:   proxy_port: None
+[0m00:28:59.138234 [info ] [MainThread]:   protocol: None
+[0m00:28:59.139234 [info ] [MainThread]:   connect_retries: 1
+[0m00:28:59.140237 [info ] [MainThread]:   connect_timeout: None
+[0m00:28:59.140237 [info ] [MainThread]:   retry_on_database_errors: False
+[0m00:28:59.141234 [info ] [MainThread]:   retry_all: False
+[0m00:28:59.142234 [info ] [MainThread]:   insecure_mode: False
+[0m00:28:59.142234 [info ] [MainThread]:   reuse_connections: None
+[0m00:28:59.143580 [info ] [MainThread]: Registered adapter: snowflake=1.8.4
+[0m00:28:59.145597 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m00:28:59.145597 [debug] [MainThread]: Using snowflake connection "debug"
+[0m00:28:59.145597 [debug] [MainThread]: On debug: select 1 as id
+[0m00:28:59.145597 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:29:04.120696 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m00:29:04.120696 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m00:29:04.120696 [debug] [MainThread]: On debug: No close available on handle
+[0m00:29:04.120696 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m00:29:04.120696 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m00:29:04.120696 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <E:\Netflix-dbt-project\dbt_project.yml> not found
+
+[0m00:29:04.120696 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  250001: Could not connect to Snowflake backend after 2 attempt(s).Aborting
+  Verify that the hostnames and port numbers in SYSTEM$ALLOWLIST are added to your firewall's allowed list.
+  To further troubleshoot your connection you may reference the following article: https://docs.snowflake.com/en/user-guide/client-connectivity-troubleshooting/overview.
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m00:29:04.120696 [debug] [MainThread]: Command `dbt debug` failed at 00:29:04.120696 after 7.74 seconds
+[0m00:29:04.120696 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m00:29:04.120696 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020319F69BB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002032DD738B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002032DD736A0>]}
+[0m00:29:04.120696 [debug] [MainThread]: Flushing usage events
+[0m23:55:44.811639 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001583B2B1C70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001583E5181C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001583E5183A0>]}
+
+
+============================== 23:55:46.381607 | 8e0bcace-8435-4968-b0f7-b2bf707872e1 ==============================
+[0m23:55:46.381607 [info ] [MainThread]: Running with dbt=1.8.7
+[0m23:55:46.423056 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'log_path': 'logs', 'fail_fast': 'False', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt run', 'static_parser': 'True', 'log_format': 'default', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m23:55:46.470862 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path E:\Netflix-dbt-project\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m23:55:46.477999 [debug] [MainThread]: Command `dbt run` failed at 23:55:46.477766 after 1.72 seconds
+[0m23:55:46.477999 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001583B2B1C70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001583E6EAE80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001583E5183A0>]}
+[0m23:55:46.481299 [debug] [MainThread]: Flushing usage events
+[0m23:59:06.426196 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B5E6B12B20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B5E7179F40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B5E9764F40>]}
+
+
+============================== 23:59:06.426196 | 367879c8-3b84-4617-baf3-8c095adbc4ea ==============================
+[0m23:59:06.426196 [info ] [MainThread]: Running with dbt=1.8.7
+[0m23:59:06.426196 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'version_check': 'True', 'debug': 'False', 'log_path': 'logs', 'fail_fast': 'False', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'introspect': 'True', 'log_format': 'default', 'static_parser': 'True', 'target_path': 'None', 'invocation_command': 'dbt debug', 'send_anonymous_usage_stats': 'True'}
+[0m23:59:06.452197 [info ] [MainThread]: dbt version: 1.8.7
+[0m23:59:06.452197 [info ] [MainThread]: python version: 3.8.6
+[0m23:59:06.452197 [info ] [MainThread]: python path: c:\users\admin\appdata\local\programs\python\python38\python.exe
+[0m23:59:06.455357 [info ] [MainThread]: os info: Windows-10-10.0.22000-SP0
+[0m23:59:07.159080 [info ] [MainThread]: Using profiles dir at C:\Users\Admin\.dbt
+[0m23:59:07.159080 [info ] [MainThread]: Using profiles.yml file at C:\Users\Admin\.dbt\profiles.yml
+[0m23:59:07.159080 [info ] [MainThread]: Using dbt_project.yml file at E:\Netflix-dbt-project\dbt_project.yml
+[0m23:59:07.159080 [info ] [MainThread]: adapter type: snowflake
+[0m23:59:07.159080 [info ] [MainThread]: adapter version: 1.8.4
+[0m23:59:07.159080 [info ] [MainThread]: Configuration:
+[0m23:59:07.159080 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:59:07.159080 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m23:59:07.159080 [info ] [MainThread]: Required dependencies:
+[0m23:59:07.159080 [debug] [MainThread]: Executing "git --help"
+[0m23:59:07.235147 [debug] [MainThread]: STDOUT: "b"usage: git [--version] [--help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m23:59:07.235147 [debug] [MainThread]: STDERR: "b''"
+[0m23:59:07.235147 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m23:59:07.238429 [info ] [MainThread]: Connection:
+[0m23:59:07.238429 [info ] [MainThread]:   account: FWQPLOT-OQ33513
+[0m23:59:07.238429 [info ] [MainThread]:   user: PRAMODD67
+[0m23:59:07.238429 [info ] [MainThread]:   database: NETFLIX_DB
+[0m23:59:07.238429 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m23:59:07.238429 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m23:59:07.238429 [info ] [MainThread]:   schema: RAW
+[0m23:59:07.238429 [info ] [MainThread]:   authenticator: None
+[0m23:59:07.245663 [info ] [MainThread]:   oauth_client_id: None
+[0m23:59:07.245663 [info ] [MainThread]:   query_tag: None
+[0m23:59:07.245663 [info ] [MainThread]:   client_session_keep_alive: False
+[0m23:59:07.245663 [info ] [MainThread]:   host: None
+[0m23:59:07.245663 [info ] [MainThread]:   port: None
+[0m23:59:07.245663 [info ] [MainThread]:   proxy_host: None
+[0m23:59:07.249229 [info ] [MainThread]:   proxy_port: None
+[0m23:59:07.249229 [info ] [MainThread]:   protocol: None
+[0m23:59:07.249229 [info ] [MainThread]:   connect_retries: 1
+[0m23:59:07.249229 [info ] [MainThread]:   connect_timeout: None
+[0m23:59:07.249229 [info ] [MainThread]:   retry_on_database_errors: False
+[0m23:59:07.249229 [info ] [MainThread]:   retry_all: False
+[0m23:59:07.254547 [info ] [MainThread]:   insecure_mode: False
+[0m23:59:07.254547 [info ] [MainThread]:   reuse_connections: None
+[0m23:59:07.254547 [info ] [MainThread]: Registered adapter: snowflake=1.8.4
+[0m23:59:07.254547 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m23:59:07.254547 [debug] [MainThread]: Using snowflake connection "debug"
+[0m23:59:07.254547 [debug] [MainThread]: On debug: select 1 as id
+[0m23:59:07.254547 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:59:08.395193 [debug] [MainThread]: SQL status: SUCCESS 1 in 1.135 seconds
+[0m23:59:08.395193 [debug] [MainThread]: On debug: Close
+[0m23:59:08.591845 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m23:59:08.591845 [info ] [MainThread]: [31m1 check failed:[0m
+[0m23:59:08.591845 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <E:\Netflix-dbt-project\dbt_project.yml> not found
+
+[0m23:59:08.607322 [debug] [MainThread]: Command `dbt debug` failed at 23:59:08.607322 after 2.23 seconds
+[0m23:59:08.607322 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m23:59:08.607322 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B5E6B12B20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B5FA7F0580>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B5FA7F05B0>]}
+[0m23:59:08.607322 [debug] [MainThread]: Flushing usage events
+[0m01:46:41.560165 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000192A9CB6C70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000192AC7281C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000192AC7283A0>]}
+
+
+============================== 01:46:41.591361 | c7eaa90a-3853-44bb-9c5e-60e1d3682f6e ==============================
+[0m01:46:41.591361 [info ] [MainThread]: Running with dbt=1.8.7
+[0m01:46:41.591361 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'fail_fast': 'False', 'version_check': 'True', 'log_path': 'logs', 'warn_error': 'None', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'False', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt run', 'static_parser': 'True', 'introspect': 'True', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m01:46:41.591361 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path E:\Netflix-dbt-project\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m01:46:41.591361 [debug] [MainThread]: Command `dbt run` failed at 01:46:41.591361 after 0.39 seconds
+[0m01:46:41.591361 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000192A9CB6C70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000192AC8FAE80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000192AC7283A0>]}
+[0m01:46:41.591361 [debug] [MainThread]: Flushing usage events
+[0m13:01:14.743552 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028E69214BB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028E6B9B8520>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028E6BCCB0D0>]}
+
+
+============================== 13:01:14.833460 | 29d5d3fd-770f-4ed2-8e8f-bf7ce69791cb ==============================
+[0m13:01:14.833460 [info ] [MainThread]: Running with dbt=1.8.7
+[0m13:01:14.833460 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'fail_fast': 'False', 'log_path': 'logs', 'version_check': 'True', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'False', 'log_format': 'default', 'introspect': 'True', 'invocation_command': 'dbt run', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m13:01:14.833460 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path E:\Netflix-dbt-project\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m13:01:14.844465 [debug] [MainThread]: Command `dbt run` failed at 13:01:14.844465 after 0.18 seconds
+[0m13:01:14.844465 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028E69214BB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028E6BCCB040>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028E6BC85B50>]}
+[0m13:01:14.844465 [debug] [MainThread]: Flushing usage events
+[0m00:07:07.711284 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B077FA6B80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B076F18400>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B07A78A520>]}
+
+
+============================== 00:07:07.748699 | 36e507ff-4c55-4053-a66c-0423abeedc65 ==============================
+[0m00:07:07.748699 [info ] [MainThread]: Running with dbt=1.8.7
+[0m00:07:07.750201 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'version_check': 'True', 'warn_error': 'None', 'log_path': 'logs', 'fail_fast': 'False', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'log_format': 'default', 'introspect': 'True', 'target_path': 'None', 'invocation_command': 'dbt ', 'send_anonymous_usage_stats': 'True'}
+[0m00:07:07.752631 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path e:\Netflix-dbt-project\Netflix_Project\dbt_packages\dbt-utils-1.3.0\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m00:07:07.752631 [debug] [MainThread]: Command `cli deps` failed at 00:07:07.752631 after 0.22 seconds
+[0m00:07:07.752631 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B077FA6B80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B07ABE21C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B07ABD09D0>]}
+[0m00:07:07.756147 [debug] [MainThread]: Flushing usage events
+[0m00:07:07.802930 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022D1A204AF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022D1C2B2760>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022D1915E5E0>]}
+
+
+============================== 00:07:07.803957 | 91871b61-c495-4924-8d1e-e5b4995a7c56 ==============================
+[0m00:07:07.803957 [info ] [MainThread]: Running with dbt=1.8.7
+[0m00:07:07.803957 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'debug': 'False', 'warn_error': 'None', 'log_path': 'logs', 'fail_fast': 'False', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'log_format': 'default', 'invocation_command': 'dbt ', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m00:07:07.803957 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path e:\Netflix-dbt-project\Netflix_Project\dbt_packages\dbt-utils-1.3.0\integration_tests\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m00:07:07.811600 [debug] [MainThread]: Command `cli deps` failed at 00:07:07.811600 after 0.15 seconds
+[0m00:07:07.811600 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022D1A204AF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022D1CCC5A00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022D1CD22460>]}
+[0m00:07:07.811600 [debug] [MainThread]: Flushing usage events
+[0m00:07:09.914248 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017781CC2C70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017782EC00A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017784F85E50>]}
+[0m00:07:09.906087 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000245675A5BB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024567C637C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002456A1D7490>]}
+
+
+============================== 00:07:09.921847 | a343f3a5-c5b4-4acc-a2c6-d0d24592ae51 ==============================
+[0m00:07:09.921847 [info ] [MainThread]: Running with dbt=1.8.7
+
+
+============================== 00:07:09.921847 | 84b0b056-4d7d-4578-a68e-666816535357 ==============================
+[0m00:07:09.921847 [info ] [MainThread]: Running with dbt=1.8.7
+[0m00:07:09.923372 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'log_path': 'logs', 'debug': 'False', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt ', 'log_format': 'default', 'static_parser': 'True', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m00:07:09.923372 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'debug': 'False', 'warn_error': 'None', 'log_path': 'logs', 'fail_fast': 'False', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'invocation_command': 'dbt ', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m00:07:09.923372 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path e:\Netflix-dbt-project\Netflix_Project\dbt_packages\dbt-utils-1.3.0\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m00:07:09.923372 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path e:\Netflix-dbt-project\Netflix_Project\dbt_packages\dbt-utils-1.3.0\integration_tests\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m00:07:09.923372 [debug] [MainThread]: Command `cli deps` failed at 00:07:09.923372 after 0.10 seconds
+[0m00:07:09.923372 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017781CC2C70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017784F577F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017785106F40>]}
+[0m00:07:09.923372 [debug] [MainThread]: Flushing usage events
+[0m00:07:09.923372 [debug] [MainThread]: Flushing usage events

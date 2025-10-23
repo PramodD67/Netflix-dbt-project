@@ -1,0 +1,21 @@
+models:
+  - name: dim_movies
+    columns:
+      - name: movie_id
+        tests:
+          - unique
+          - not_null
+      - name: movie_title
+        tests:
+          - not_null
+  - name: fct_ratings
+    columns:
+      - name: movie_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_movies')
+              field: movie_id
+      # - name: rating
+      #   tests:
+      #     - accepted_values: ['1','2','3','4','5']
